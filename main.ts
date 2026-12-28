@@ -21,6 +21,9 @@ function checkLine(text: string): void {
   if (text.length > CHAR_LIMIT) {
     throw new Error(`line is ${text.length} chars, limit is ${CHAR_LIMIT}`);
   }
+  if (/\t| {2}/.test(text)) {
+    throw new Error("line must use single spaces only, no tabs");
+  }
 }
 
 checkLine(LINE);

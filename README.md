@@ -10,7 +10,7 @@ The fridge's funniest one-line complaint about its owner, well inside the 280-ch
 
 ## Craft note
 
-The complaint is specific, not generic: aspirational oat milk, emergency bacon, three weeks of cold storage. The fridge is not angry about the food — it is tired of being the unpaid babysitter for a personality change that never showed up.
+The complaint earns its laugh from specifics rather than attitude: aspirational oat milk bought for a "new you," emergency bacon kept for the old one, and three weeks of cold storage in between. The fridge is not really angry about the food — it is tired of being the unpaid babysitter for a personality change that never showed up, and of holding the evidence right next to the thing that gives the game away.
 
 ## Run
 
@@ -18,4 +18,4 @@ The complaint is specific, not generic: aspirational oat milk, emergency bacon, 
 node main.ts
 ```
 
-Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `/output/entry.txt`) and prints it with its character count.
+Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `/output/entry.txt`) and prints it with its character count. Before writing, the script checks the line is a single tidy line within the limit, so an accidental edit cannot silently break the format.
